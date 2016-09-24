@@ -1,1 +1,3 @@
-Welcome to the Minimum Wallpaper wiki!
+**[[Personally tested devices that work]]**
+
+
