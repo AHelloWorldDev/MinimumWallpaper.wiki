@@ -12,6 +12,12 @@
 | ---            | :---:   | ---         |
 | Y6             | 5.1.1   | 2016-09-24  |
 
+## Lenovo
+
+| Model          | Android | Last Tested |
+| ---            | :---:   | ---         |
+| A7-40          | 4.4.2   | 2016-09-24  |
+
 ## LG
 
 | Model          | Android | Last Tested |
